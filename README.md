@@ -2,7 +2,7 @@
 
 Mission Control is a web management tool that allows for better quality control of all our BIM Models without the need to open each model one by one, which saves an incredible amount of time, and assures the data integrity and performance stability in the environment. Furthermore, the tool can track the progression of every event and operation that happens in the Model. 
 
-This web application will allow for users to control modeling behaviors following project standard in Revit. Based upon the settings stored in mongoDB by the web UI, the Revit Addin tool will activate or deactivate certain toolsets. 
+This web application allows users to control modeling behaviors according to project standards in Revit. Based on the settings stored in MongoDB by the web UI, the Revit add-in activates or deactivates certain toolsets.
 
 ![](MissionControl_Architecture.png)
 
@@ -14,7 +14,7 @@ The Clean-up Revit Code is the **View Folder** together with the Keras Python co
 
 
 ## Presentations
-Here you can have a look of some presentation where mission control appeared.
+Here are some presentations featuring Mission Control.
 
 https://www.youtube.com/watch?v=viwFJINRmqg  AEC Hackathon Winner Bay Area
 https://drive.google.com/file/d/1_Fq9QBGr-pz-AxdyE-hiS9W2f-wBEFZz/view?usp=sharing TTCore Hackathon Winner Seattle
